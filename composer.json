@@ -1,0 +1,32 @@
+{
+    "name": "unirate/flight-unirate",
+    "description": "Flight PHP plugin for the UniRate API: currency exchange rates, conversion, supported currencies and VAT rates, with optional JSON routes. No third-party dependencies.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["flight", "flightphp", "flight-plugin", "unirate", "currency", "exchange-rates", "currency-converter", "forex", "vat"],
+    "homepage": "https://unirateapi.com",
+    "support": {
+        "issues": "https://github.com/UniRate-API/flight-unirate/issues",
+        "source": "https://github.com/UniRate-API/flight-unirate",
+        "docs": "https://unirateapi.com"
+    },
+    "authors": [
+        {"name": "UniRate API", "homepage": "https://unirateapi.com"}
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "flightphp/core": "^3.0"
+    },
+    "suggest": {
+        "flightphp/core": "UniRate::register()/routes() need a Flight v3 Engine; the Client works without Flight"
+    },
+    "autoload": {
+        "psr-4": {"UniRate\\Flight\\": "src/"}
+    },
+    "config": {"sort-packages": true},
+    "minimum-stability": "stable"
+}
